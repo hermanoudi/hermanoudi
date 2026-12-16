@@ -22,7 +22,7 @@
 - 💼 Há mais de 5 anos lidero squads no **Luizalabs (Magazine Luiza)**, cuidando de sistemas críticos de varejo: pedidos e indicadores de negócio, com centenas de pedidos por minuto.
 - 🔁 Conduzi a migração de um monolito .NET legado para microsserviços em **Python, FastAPI, Kafka e Kubernetes**.
 - 🤖 Fora do Luizalabs, construo **agentes de IA para pequenas empresas**, com foco no que vem depois do demo: avaliação, custo, segurança e observabilidade.
-- 🎓 Cursando MBA em Engenharia de Software com IA.
+- 🎓 MBA em Engenharia de Software com IA.
 - 📫 Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/hermano-fl%C3%A1vio-06164837/) ou por [e-mail](mailto:hermanoudi@gmail.com).
 
 ### 🛠️ Tecnologias
