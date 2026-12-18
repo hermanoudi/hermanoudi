@@ -40,7 +40,7 @@
 | Projeto | Descrição |
 | --- | --- |
 | [Bot LL Magazine](https://github.com/hermanoudi/bot-ll-magazine) | A lojista manda a foto da peça; a IA sugere os campos, cadastra o produto na vitrine e divulga no grupo do WhatsApp. |
-| [Moura Gestão](https://github.com/hermanoudi/manager-mourafundacoes) | Gestão de clientes, obras, medições e faturamento de uma empresa de fundações. FastAPI assíncrono e PWA em Next.js. |
+| [Moura Agent](https://github.com/hermanoudi/mourafundacoes-agent) | Agente de IA em produção que faz orçamentos de estacas pelo WhatsApp: extrai o pedido de texto, foto ou PDF, calcula o preço em código (nunca no LLM) e só envia depois da aprovação do dono. LangGraph, LiteLLM e FastAPI. |
 | [ContrataPro](https://github.com/hermanoudi/contratapro) | Conecta clientes a profissionais autônomos, com agenda e assinatura via Mercado Pago. No ar em [contratapro.com.br](https://contratapro.com.br). |
 
 ### 📊 Estatísticas
