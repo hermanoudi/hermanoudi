@@ -19,7 +19,7 @@
 
 ### 🚀 Sobre mim
 
-- 💼 Há mais de 5 anos lidero squads no **Luizalabs (Magazine Luiza)**, cuidando de sistemas críticos de varejo: pedidos e indicadores de negócio, com centenas de pedidos por minuto.
+- 💼 Há mais de 6 anos lidero squads no **Luizalabs (Magazine Luiza)**, cuidando de sistemas críticos de varejo: pedidos e indicadores de negócio, com centenas de pedidos por minuto.
 - 🔁 Conduzi a migração de um monolito .NET legado para microsserviços em **Python, FastAPI, Kafka e Kubernetes**.
 - 🤖 Fora do Luizalabs, construo **agentes de IA para pequenas empresas**, com foco no que vem depois do demo: avaliação, custo, segurança e observabilidade.
 - 🎓 MBA em Engenharia de Software com IA.
@@ -42,7 +42,7 @@
 | [Bot LL Magazine](https://github.com/hermanoudi/bot-ll-magazine) | A lojista manda a foto da peça; a IA sugere os campos, cadastra o produto na vitrine e divulga no grupo do WhatsApp. |
 | [Moura Gestão](https://github.com/hermanoudi/manager-mourafundacoes) | Gestão de clientes, obras, medições e faturamento de uma empresa de fundações. FastAPI assíncrono e PWA em Next.js. |
 | [ContrataPro](https://github.com/hermanoudi/contratapro) | Conecta clientes a profissionais autônomos, com agenda e assinatura via Mercado Pago. No ar em [contratapro.com.br](https://contratapro.com.br). |
-| [mba-ia-greenfield-project](https://github.com/hermanoudi/mba-ia-greenfield-project) | Estudos do MBA em Engenharia de Software com IA |
+|\
 
 ### 📊 Estatísticas
 
